@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 New Year Card | ItsRayLab</title>
+<meta name="description" content="The lab&#x27;s first tool: a 2027 New Year fortune drawn as a single card. It shows how rare your result feels — without inventing a fake denominator.">
+<link rel="canonical" href="https://itsraylab.vercel.app/en/tools/card2027/">
+<link rel="alternate" hreflang="ko" href="https://itsraylab.vercel.app/ko/tools/card2027/">
+<link rel="alternate" hreflang="en" href="https://itsraylab.vercel.app/en/tools/card2027/">
+<link rel="alternate" hreflang="x-default" href="https://itsraylab.vercel.app/ko/tools/card2027/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="잇츠레이랩 ItsRayLab">
+<meta property="og:title" content="2027 New Year Card | ItsRayLab">
+<meta property="og:description" content="The lab&#x27;s first tool: a 2027 New Year fortune drawn as a single card. It shows how rare your result feels — without inventing a fake denominator.">
+<meta property="og:url" content="https://itsraylab.vercel.app/en/tools/card2027/">
+<meta property="og:image" content="https://itsraylab.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231d6b4f'/%3E%3Ctext x='50' y='70' font-size='58' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--ink:#1c2420;--muted:#5c6a62;--line:#dde4dd;--accent:#1d6b4f;--accent-soft:#e8f2ec;--bg:#fbfcfa;--card:#fff;--hero:#17352a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(251,252,250,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
+.hbar{display:flex;align-items:center;gap:14px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:800;font-size:18px}
+.logo .mark{width:30px;height:30px;border-radius:8px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:17px}
+.logo small{font-weight:600;color:var(--muted);letter-spacing:.12em;font-size:10px;display:block;line-height:1.1}
+.lang{margin-left:auto;font-size:14px;font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 13px;background:var(--card)}
+nav.tabs{display:flex;gap:4px;padding:0 0 10px;overflow-x:auto;scrollbar-width:none}
+nav.tabs a{text-decoration:none;font-size:14px;font-weight:600;color:var(--muted);padding:5px 11px;border-radius:999px;white-space:nowrap}
+nav.tabs a:hover{background:var(--accent-soft);color:var(--accent)}
+.hook{padding:26px 0 6px;font-size:15px;color:var(--muted)}
+.hook strong{color:var(--ink);font-size:17px}
+.hook a{color:var(--accent);font-weight:700;text-decoration:none;margin-left:8px;white-space:nowrap}
+.hero{background:var(--hero);color:#f2f7f3;border-radius:20px;padding:30px 26px;margin:16px 0 8px}
+.badge{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.02em;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:4px 11px;border-radius:999px}
+.hero h1{font-size:clamp(27px,6vw,38px);line-height:1.28;margin:16px 0 12px;letter-spacing:-.01em}
+.hero p{margin:0 0 22px;color:#cfded3;font-size:16px;max-width:34em}
+.btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:12px;padding:13px 20px;font-size:15.5px}
+.btn-main{background:#fff;color:var(--hero)}
+.btn-ghost{border:1px solid rgba(255,255,255,.4);color:#fff;margin-left:8px}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-line{border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.metrics{display:flex;gap:26px;margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-size:13px;color:#b9cec0}
+.metrics b{display:block;font-size:21px;color:#fff;line-height:1.2}
+.cycle{text-align:center;color:var(--muted);font-weight:700;font-size:14.5px;padding:18px 0 4px}
+section{padding:30px 0 6px}
+section h2{font-size:23px;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 18px;font-size:15px}
+.tool{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:12px}
+.tool .meta{font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.06em;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{border:1px solid var(--line);border-radius:999px;padding:1px 9px;font-size:12px;letter-spacing:0}
+.pill.live{color:var(--accent);border-color:#bcd8c8;background:var(--accent-soft)}
+.tool h3{font-size:21px;margin:8px 0 4px}
+.tool p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.tool .row{display:flex;gap:8px;flex-wrap:wrap}
+.tool .row .btn{padding:10px 16px;font-size:14.5px}
+.field{background:var(--accent-soft);border:1px solid #cfe3d6;border-radius:20px;padding:26px;margin:14px 0 4px}
+.kicker{font-size:12.5px;font-weight:800;letter-spacing:.14em;color:var(--accent)}
+.field h2{font-size:26px;margin:8px 0 8px}
+.field p{color:#37503f;margin:0 0 16px}
+.field .badges{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
+.filters button{font:inherit;font-size:14px;font-weight:700;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;cursor:pointer;color:var(--muted)}
+.filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.log{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:12px}
+.log .meta{font-size:13px;color:var(--muted);font-weight:700;display:flex;gap:8px;align-items:center}
+.log h3{font-size:18.5px;margin:7px 0 5px;line-height:1.4}
+.log p{margin:0;color:var(--muted);font-size:15px}
+.maker{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.maker .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.maker h3{margin:0 0 8px;font-size:18px}
+.maker p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.strip{margin:26px 0 8px;background:var(--hero);color:#e7f0e9;border-radius:14px;padding:16px 20px;font-size:14.5px;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:36px;padding:22px 0 40px;color:var(--muted);font-size:14px;display:flex;gap:14px;flex-wrap:wrap}
+footer a{color:var(--accent);font-weight:700;text-decoration:none}
+.detail{padding:28px 0 6px}
+.back{color:var(--accent);font-weight:700;text-decoration:none;font-size:14.5px}
+.detail h1{font-size:clamp(26px,5.6vw,36px);line-height:1.3;margin:14px 0 12px;letter-spacing:-.01em}
+.lead{font-size:17px;color:#39463d;margin:0 0 20px}
+.lang-note{background:#fdf6e3;border:1px solid #ecd9a0;border-radius:12px;padding:12px 16px;font-size:14.5px;margin:0 0 20px}
+.detail h2{font-size:20px;margin:30px 0 10px}
+.detail p.body{margin:0 0 14px;font-size:16px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{border-left:3px solid var(--accent-soft);padding:2px 0 14px 18px;position:relative}
+.timeline li::before{content:"";position:absolute;left:-7px;top:9px;width:11px;height:11px;border-radius:50%;background:var(--accent)}
+.timeline b{display:block}
+.timeline span{color:var(--muted);font-size:15px}
+.updates{color:var(--muted);font-size:15px}
+.numbers{display:flex;gap:12px;margin:18px 0 6px}
+.numbers .num{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.numbers b{font-size:26px;display:block;line-height:1.15;color:var(--accent)}
+.numbers span{font-size:13.5px;color:var(--muted);font-weight:600}
+.related{display:grid;gap:10px}
+.related a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 19px;font-weight:700}
+.related a small{display:block;color:var(--muted);font-weight:600;font-size:13px}
+details.original{margin-top:26px;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:16px 20px}
+details.original summary{cursor:pointer;font-weight:800;color:var(--accent)}
+@media(max-width:560px){.maker{grid-template-columns:1fr}.btn-ghost{margin-left:0;margin-top:8px}.hero{padding:24px 20px}.metrics{gap:18px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "잇츠레이랩 ItsRayLab", "url": "https://itsraylab.vercel.app/", "inLanguage": ["ko", "en"], "author": {"@type": "Person", "name": "RAY"}}</script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+<div class="hbar">
+<a class="logo" href="/en/"><span class="mark">R</span><span>ItsRayLab<small>ITSRAYLAB</small></span></a>
+<a class="lang" href="/ko/tools/card2027/" data-event="language_switch">한국어</a>
+</div>
+<nav class="tabs"><a href="/en/#now">Current experiment</a><a href="/en/#tools">Tools</a><a href="/en/#logs">Lab log</a><a href="/en/#maker">Maker</a></nav>
+</div></header>
+<main class="wrap">
+
+<div class="detail">
+<a class="back" href="/en/#tools">← Back to list</a>
+<div class="meta" style="margin-top:16px;font-size:13px;font-weight:700;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap">
+<span>EXP 001</span><span class="pill live">Live</span><span class="pill">Korean version</span></div>
+<h1>2027 New Year Card</h1>
+<p class="lead">The lab&#x27;s first tool: a 2027 New Year fortune drawn as a single card. It shows how rare your result feels — without inventing a fake denominator.</p>
+<div class="lang-note">The description is in English; this tool currently runs in Korean.</div>
+<a class="btn btn-accent" href="https://itsraylab-card2027.vercel.app" target="_blank" rel="noopener" data-event="tool_click_card2027">Open Korean version ↗</a>
+<a class="btn btn-line" href="/en/lab/card-rarity/">Read the related log</a>
+<h2>Why it was made</h2><p class="body">Fortune cards get shared when the result feels special. Instead of fixed grade probabilities, the card shows a top-percentile feeling, and we decided never to invent participant counts before real visits accumulate.</p>
+<h2>What changed</h2><ul class="timeline"><li><b>Top-percentile feeling</b><span>The first screen shows a rare card to spark curiosity.</span></li><li><b>Small display</b><span>Percentages stay small; decimals only when needed.</span></li><li><b>Lower ranks hidden</b><span>Stigmatizing lower percentages are hidden; only the band name shows.</span></li></ul>
+<h2>Actual result</h2><p class="body">The lab&#x27;s first tool. Once real participation accumulates, the total count will be shown.</p>
+<h2>Updates</h2><p class="updates">2026.12.13 · Rarity rules settled</p>
+<h2>Keep exploring</h2><div class="related"><a href="/en/lab/card-rarity/"><small>2026.12.13 · Tools</small>New Year card rarity, without a fake denominator</a><a href="/en/tools/santa/"><small>EXP 003 · Seasonal</small>Santa Gift</a><a href="/en/tools/award/"><small>EXP 002 · Live</small>Award of the Year</a></div>
+</div>
+
+</main>
+<footer><div class="wrap" style="display:flex;gap:14px;flex-wrap:wrap;padding:0">
+<span>ItsRayLab · being built by RAY</span>
+<a href="https://www.threads.com/@itsraylab_" target="_blank" rel="noopener" data-event="threads_click">Threads @itsraylab_</a>
+<span>Last updated Dec 27, 2026</span>
+</div></footer>
+<script>
+document.querySelectorAll('[data-event]').forEach(function(el){
+  el.addEventListener('click',function(){try{window.va('event',{name:el.dataset.event});}catch(e){}});
+});
+var d=document.getElementById('days-left');
+if(d){var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Seoul'}));
+var end=new Date(2026,11,26);var diff=Math.max(0,Math.ceil((end-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/86400000));
+d.textContent=diff;}
+document.querySelectorAll('.filters button').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.filters button').forEach(function(b){b.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    var f=btn.dataset.filter;
+    document.querySelectorAll('.log').forEach(function(card){
+      card.style.display=(f==='all'||card.dataset.cat===f)?'':'none';});
+  });
+});
+</script>
+</body>
+</html>
